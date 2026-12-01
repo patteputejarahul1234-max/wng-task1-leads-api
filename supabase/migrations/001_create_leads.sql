@@ -43,3 +43,5 @@ create policy "deny_all_public_access"
   for all
   using (false)
   with check (false);
+grant usage on schema public to service_role;
+grant select, insert, update, delete on table public.leads to service_role;
